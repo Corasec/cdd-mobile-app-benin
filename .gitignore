@@ -13,3 +13,20 @@ web-build/
 # macOS
 .DS_Store
 .idea/*
+
+# Projet natif, régénéré par `expo prebuild`
+/android/
+/ios/
+
+# Clés de signature, secrets et paquets compilés
+*.keystore
+*.jks
+*.p8
+*.p12
+*.pem
+*.key
+credentials.json
+.env
+.env.*
+*.apk
+*.aab
